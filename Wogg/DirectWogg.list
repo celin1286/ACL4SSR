@@ -71,3 +71,6 @@ DOMAIN-SUFFIX,nxog.eu.org
 DOMAIN-SUFFIX,down.nigx.cn
 DOMAIN-SUFFIX,live.catvod.com
 DOMAIN-SUFFIX,live.264788.xyz
+DOMAIN,cms.lyyytv.cn,DIRECT
+DOMAIN,fys.lyyytv.cn,DIRECT
+IP-CIDR,64.90.22.52/32,DIRECT
