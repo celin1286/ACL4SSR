@@ -47,3 +47,8 @@ payload:
   - DOMAIN-SUFFIX,zabc.net
   - DOMAIN-SUFFIX,4kmp.com
   - DOMAIN-SUFFIX,sdzhgt.com
+
+  # 其他直连
+  - DOMAIN,cms.lyyytv.cn,DIRECT
+  - DOMAIN,fys.lyyytv.cn,DIRECT
+  - IP-CIDR,64.90.22.52/32,DIRECT
