@@ -52,3 +52,7 @@ payload:
   - DOMAIN,cms.lyyytv.cn
   - DOMAIN,fys.lyyytv.cn
   - IP-CIDR,64.90.22.52/32
+  - DOMAIN,pc-api.uc.cn
+  - DOMAIN,drive.uc.cn
+  - DOMAIN-SUFFIX,pds.uc.cn
+  - DOMAIN-SUFFIX,uc.cn
