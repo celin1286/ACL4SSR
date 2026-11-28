@@ -39,6 +39,18 @@ DOMAIN,ol.epicgames.com
 # > Google
 DOMAIN-SUFFIX,dl.google.com
 DOMAIN,safebrowsing.googleapis.com
+# > Hong Kong Banks
+DOMAIN-SUFFIX,alipay.hk
+DOMAIN-SUFFIX,alipayhk.com
+DOMAIN-SUFFIX,antbank.hk
+DOMAIN-SUFFIX,bank.za.group
+DOMAIN-SUFFIX,citibank.com.hk
+DOMAIN-SUFFIX,hangseng.com
+DOMAIN-SUFFIX,hangseng.com.hk
+DOMAIN-SUFFIX,hsbc.com.hk
+DOMAIN-SUFFIX,hsbc.hk
+DOMAIN-SUFFIX,standardchartered.com.hk
+DOMAIN-SUFFIX,zabank.com
 # > Microsoft
 DOMAIN-SUFFIX,msftconnecttest.com
 # - USER-AGENT,Microsoft%20Remote%20Desktop*
@@ -112,6 +124,9 @@ DOMAIN,steamuserimages-a.akamaihd.net
 DOMAIN,wmsjsteam.com
 # - USER-AGENT,Steam*
 # > Tailscale
+PROCESS-NAME,tailscaled
+PROCESS-NAME,tailscaled.exe
+DOMAIN-SUFFIX,ts.net
 IP-CIDR,100.64.0.0/10,no-resolve
 # > Tesla
 DOMAIN-SUFFIX,solarcity.com
