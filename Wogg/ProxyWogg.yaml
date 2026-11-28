@@ -1,14 +1,14 @@
 payload:
-  # 下饭代理
-  -DOMAIN-SUFFIX,txfpan.top
-  -DOMAIN-SUFFIX,txfyyds.top
-
-# 冰茶代理
+  # 冰茶代理
   - DOMAIN-SUFFIX,188766.xyz
 
-# A1X Media
+  # A1X Media
   - DOMAIN-SUFFIX,a1xs.vip
 
-# cloudflare tunnel
+  # cloudflare tunnel
   - DOMAIN-SUFFIX,argotunnel.com
-  - IP-CIDR,198.41.128.0/17
+  - IP-CIDR,198.41.128.0/17,no-resolve
+
+  # 下饭代理
+  - DOMAIN-SUFFIX,txfpan.top
+  - DOMAIN-SUFFIX,txfyyds.top

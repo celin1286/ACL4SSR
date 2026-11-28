@@ -2,50 +2,71 @@
   "version": 3,
   "rules": [
     {
+      "domain": [
+        "cms.lyyytv.cn",
+        "fys.lyyytv.cn",
+        "pc-api.uc.cn",
+        "drive.uc.cn",
+        "hrtv.118138.xyz"
+      ],
       "domain_suffix": [
         "xiaocge.fun",
         "fmao.site",
         "feimo.fun",
         "fmao.shop",
         "xiaocgege.shop",
+        "tvpanpan.site",
+        "mmpanpan.site",
         "wogg.one",
         "wogg.lol",
         "xxooo.cf",
         "333232.xyz",
+        "888484.xyz",
+        "wogg.net",
+        "wogg.live",
         "0v.fit",
-        "erxiaofn.site",
         "muou.asia",
         "muou.site",
         "666291.xyz",
-        "xsayang.fun",
+        "333291.xyz",
+        "muoua.top",
+        "xhban.xyz",
+        "erxiaofn.site",
+        "2xiaopan.one",
+        "xiaomi666.fun",
+        "mihdr.top",
+        "xiaomiai.site",
+        "miqk.cc",
         "yydsys.top",
         "yydsys.cc",
         "214521.xyz",
+        "yydsys.de5.net",
+        "yydsys.de",
+        "xsayang.fun",
         "lu521.cn",
         "iptvpro.pw",
         "zabc.net",
         "4kmp.com",
-        "xhban.xyz",
-        "sdzhgt.com"
+        "sdzhgt.com",
+        "sduc.cloud",
+        "shandian.blog",
+        "sduc.site",
+        "430520.xyz",
+        "nxog.eu.org",
+        "down.nigx.cn",
+        "live.catvod.com",
+        "live.264788.xyz",
+        "pds.uc.cn",
+        "uc.cn",
+        "118138.xyz"
       ],
       "ip_cidr": [
         "149.88.87.72/32",
-        "154.222.27.33/32"
+        "43.248.128.118/32",
+        "154.222.27.33/32",
+        "38.76.197.172/32",
+        "64.90.22.52/32"
       ]
     }
   ]
-
 }
-
-
-
-
-
-
-
-
-
-
-
-
-

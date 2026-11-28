@@ -62,8 +62,6 @@ DOMAIN-SUFFIX,sdzhgt.com
 DOMAIN-SUFFIX,sduc.cloud
 DOMAIN-SUFFIX,shandian.blog
 DOMAIN-SUFFIX,sduc.site
-
-# 闪电直连
 DOMAIN-SUFFIX,430520.xyz
 DOMAIN-SUFFIX,nxog.eu.org
 
@@ -78,3 +76,7 @@ DOMAIN,pc-api.uc.cn
 DOMAIN,drive.uc.cn
 DOMAIN-SUFFIX,pds.uc.cn
 DOMAIN-SUFFIX,uc.cn
+
+# hrtv 港澳台直播
+DOMAIN,hrtv.118138.xyz
+DOMAIN-SUFFIX,118138.xyz
