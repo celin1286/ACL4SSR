@@ -120,6 +120,7 @@ payload:
   - DOMAIN-SUFFIX,autodraw.com
   - DOMAIN-SUFFIX,blogblog.com
   - DOMAIN-SUFFIX,chromeexperiments.com
+  - DOMAIN-SUFFIX,cloudproxy.app
   - DOMAIN-SUFFIX,creativelab5.com
   - DOMAIN-SUFFIX,culturalspot.org
   - DOMAIN-SUFFIX,dartlang.org
@@ -389,6 +390,11 @@ payload:
   - IP-CIDR,203.174.66.64/26,no-resolve
   - IP-CIDR,203.174.77.0/24,no-resolve
 
+  # > Matrix
+  - DOMAIN-SUFFIX,element.io
+  - DOMAIN-SUFFIX,matrix.org
+  - DOMAIN-SUFFIX,vector.im
+
   # > PicACG
   - DOMAIN-SUFFIX,bidobido.xyz
   - DOMAIN-SUFFIX,bikaios.xyz
@@ -436,6 +442,15 @@ payload:
 
   # > TestFlight
   - DOMAIN,testflight.apple.com
+
+  # > Tinder
+  - DOMAIN-SUFFIX,gotinder.com
+  - DOMAIN,mhg0jr.launches.appsflyersdk.com
+  - DOMAIN,mhg0jr-launches.appsflyersdk.com
+  - DOMAIN,mhg0jr.skadsdkless.appsflyersdk.com
+  - DOMAIN,mhg0jr-skadsdkless.appsflyersdk.com
+  - DOMAIN,o825645.ingest.us.sentry.io
+  - DOMAIN-SUFFIX,tindersparks.com
 
   # > Top blocked sites
   - DOMAIN-SUFFIX,2o7.net
@@ -745,6 +760,7 @@ payload:
   - DOMAIN-SUFFIX,nimg.jp
   - DOMAIN-SUFFIX,nintendo.com
   - DOMAIN-SUFFIX,nintendo.net
+  - DOMAIN-SUFFIX,notion.com
   - DOMAIN-SUFFIX,notion.so
   - DOMAIN-SUFFIX,novafile.com
   - DOMAIN-SUFFIX,nrk.no
@@ -904,6 +920,7 @@ payload:
   - DOMAIN-SUFFIX,trakt.tv
   - DOMAIN-SUFFIX,transparency.org
   - DOMAIN-SUFFIX,trello.com
+  - DOMAIN-SUFFIX,trellocdn.com
   - DOMAIN-SUFFIX,trendsmap.com
   - DOMAIN-SUFFIX,trulyergonomic.com
   - DOMAIN-SUFFIX,trustasiassl.com
@@ -1065,6 +1082,11 @@ payload:
   - DOMAIN-SUFFIX,twitterinc.com
   - DOMAIN-SUFFIX,twitteroauth.com
   - DOMAIN-SUFFIX,twitterstat.us
+
+  # > Userscripts
+  - DOMAIN-SUFFIX,greasyfork.org
+  - DOMAIN-SUFFIX,sleazyfork.org
+  - DOMAIN-SUFFIX,tampermonkey.net
 
   # > V2EX
   - DOMAIN-SUFFIX,v2ex.com
